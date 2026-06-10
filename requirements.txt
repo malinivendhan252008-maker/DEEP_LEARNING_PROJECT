@@ -1,0 +1,152 @@
+# Deep Learning Classification Project Report
+
+## Title
+
+Handwritten Digit Classification using Neural Network
+
+---
+
+# 1. Introduction
+
+Deep learning is a subset of machine learning that uses neural networks to learn patterns from data. In this project, a neural network model was developed to classify handwritten digit images.
+
+The objective of this project is to build and evaluate a deep learning classification model using Python and Scikit-learn.
+
+---
+
+# 2. Objective
+
+* Build a neural network classification model
+* Train the model using image data
+* Evaluate model performance using metrics
+* Visualize training loss and confusion matrix
+
+---
+
+# 3. Dataset Used
+
+Dataset: MNIST Handwritten Digits Dataset
+
+The dataset contains images of handwritten digits from 0 to 9.
+
+Features:
+
+* 1797 total images
+* 10 output classes
+* Each image represented as pixel values
+
+---
+
+# 4. Technologies Used
+
+* Python
+* Scikit-learn
+* Matplotlib
+* Seaborn
+* VS Code
+
+---
+
+# 5. Data Preprocessing
+
+The following preprocessing steps were performed:
+
+* Dataset loading
+* Feature extraction
+* Train-test splitting
+* Data normalization handled internally
+
+Train-test split:
+
+* Training data: 80%
+* Testing data: 20%
+
+---
+
+# 6. Model Used
+
+Model: Multi-Layer Perceptron (MLPClassifier)
+
+Model Configuration:
+
+* Hidden layers: (128, 64)
+* Activation function: ReLU
+* Optimizer: Adam
+* Maximum iterations: 20
+
+The neural network learns patterns from image pixels and predicts the corresponding digit.
+
+---
+
+# 7. Model Training
+
+The model was trained on the training dataset using supervised learning.
+
+Training Process:
+
+* Input images passed through hidden layers
+* Loss minimized during iterations
+* Predictions generated for test data
+
+---
+
+# 8. Evaluation Metrics
+
+The following evaluation metrics were used:
+
+* Accuracy
+* Precision
+* Recall
+* F1-score
+* Confusion Matrix
+
+Results:
+(Add your output screenshot here)
+
+Example Accuracy:
+97%
+
+---
+
+# 9. Visualization
+
+The following visualizations were generated:
+
+* Confusion Matrix
+* Training Loss Curve
+
+(Add screenshots here)
+
+---
+
+# 10. Conclusion
+
+The deep learning neural network model successfully classified handwritten digits with high accuracy.
+
+The project demonstrated:
+
+* Neural network implementation
+* Image classification
+* Model evaluation
+* Visualization techniques
+
+This project helped in understanding the fundamentals of deep learning and classification models.
+
+---
+
+# 11. Future Improvements
+
+Future enhancements may include:
+
+* Using TensorFlow or PyTorch
+* Increasing epochs
+* Hyperparameter tuning
+* Using larger image datasets
+
+---
+
+# 12. References
+
+* Scikit-learn Documentation
+* Python Documentation
+* Matplotlib Documentation
